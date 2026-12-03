@@ -41,7 +41,7 @@ It is a single page with anchor-linked sections:
 | [Kasign](https://kartproduction.github.io/kasign/) | Graphic design work and projects |
 | [Kalendar by Kasign](https://kartproduction.github.io/kalendarbykasign/) | An offline-first calendar with photo-based designs ([source](https://github.com/kartproduction/kalendar)) |
 | [Kauncher](https://kartproduction.github.io/kauncher/) | A minimalist launcher for Android, with an iPhone web app ([source](https://github.com/kartproduction/kauncher)) |
-| [Kutout](https://kartproduction.github.io/Kutout/) | A free background remover for the browser, with an Android app ([source](https://github.com/kartproduction/Kutout)) |
+| [Kutout](https://kartproduction.github.io/kutout/) | A free background remover for the browser, with an Android app ([source](https://github.com/kartproduction/Kutout)) |
 
 ## How it was made
 
