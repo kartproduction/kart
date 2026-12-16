@@ -18,10 +18,10 @@ Kart Production uses creativity for positive change. The site introduces the stu
 
 It is a single page with anchor-linked sections:
 
-- **Hero:** a short introduction, with buttons to explore the work or get in touch
-- **About us:** who is behind the studio, what it does, and its mission
-- **Portfolio:** the main projects
-- **More from Kart Production:** links to the studio's other sites and apps
+- **Hero:** a short introduction, with a switcher for each discipline
+- **Portfolio:** the main projects, with category filters and a detail pop-up for each
+- **Ecosystem:** a searchable list of the studio's other sites and apps
+- **Studio:** who is behind it, what it does, and its mission
 - **Contact:** a message form and ways to get in touch
 
 ### Portfolio projects
@@ -47,7 +47,7 @@ It is a single page with anchor-linked sections:
 
 ## How it was made
 
-A static single-page website hosted on GitHub Pages. It uses anchor navigation, a responsive layout, and a light and dark theme toggle.
+A static single-page website hosted on GitHub Pages, styled with Tailwind CSS (built into the page). It has a responsive layout, a mobile menu, and a light and dark theme toggle.
 
 ## License
 
