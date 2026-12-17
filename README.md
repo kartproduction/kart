@@ -43,6 +43,7 @@ It is a single page with anchor-linked sections:
 | [Kauncher](https://kartproduction.github.io/kauncher/) | A minimalist launcher for Android, with an iPhone web app ([source](https://github.com/kartproduction/kauncher)) |
 | [Kutout](https://kartproduction.github.io/kutout/) | A free background remover for the browser, with an Android app ([source](https://github.com/kartproduction/Kutout)) |
 | [Kalm](https://kartproduction.github.io/kalm/) | Breathe, Meditate, Sleep ([source](https://github.com/kartproduction/kalm)) |
+| [Kames](https://kartproduction.github.io/kames/) | Classic and Nepali games that work offline, on the web, Android, and Windows ([source](https://github.com/kartproduction/kames)) |
 | [Kartography](https://www.instagram.com/khadanacharya/) | The studio's photography, on Instagram |
 
 ## How it was made
@@ -53,11 +54,13 @@ A static single-page website hosted on GitHub Pages, styled with Tailwind CSS (b
 
 Copyright (c) 2013-2026 Kart Production. All rights reserved.
 
-Viewing the website or its source code does not give you permission to copy, modify, redistribute, republish, rename, or repackage it. You may share a link to the website. The names Kart Production, Kasign, Kartory, Kalendar by Kasign, Kauncher, Kutout, Kalm, Kartography, The Change Voice, and Hope For A Change, and their logos, may not be used for other projects without written permission. See [LICENSE](LICENSE) for the full terms.
+Viewing the website or its source code does not give you permission to copy, modify, redistribute, republish, rename, or repackage it. You may share a link to the website. The names Kart Production, Kasign, Kartory, Kalendar by Kasign, Kauncher, Kutout, Kalm, Kames, Kartography, The Change Voice, and Hope For A Change, and their logos, may not be used for other projects without written permission. See [LICENSE](LICENSE) for the full terms.
 
 Kutout is a separate project with its own license (AGPL-3.0) in [its own repository](https://github.com/kartproduction/Kutout). This license covers only this website.
 
 Kalm is a separate project with its own license in [its own repository](https://github.com/kartproduction/kalm). This license covers only this website.
+
+Kames is a separate project with its own license in [its own repository](https://github.com/kartproduction/kames). This license covers only this website.
 
 ## Contact
 
